@@ -12,13 +12,13 @@
 
 <h2><strong>📊 GitHub Stats</strong></h2>
 
-![](https://github-readme-stats.vercel.app/api?username=mkumar1205-beep&show_icons=true&theme=radical)
+![](https://github-readme-stats.vercel.app/api?username=mkumar1205&show_icons=true&theme=radical)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mkumar1205-beep&layout=compact&theme=radical)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=mkumar1205&layout=compact&theme=radical)
 
 
 <!--
-**mkumar1205-beep/mkumar1205-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**mkumar1205/mkumar1205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
